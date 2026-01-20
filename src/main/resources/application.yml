@@ -1,0 +1,9 @@
+frankfurter:
+  api:
+    base-url: https://api.frankfurter.app
+
+github:
+  username: mbasuki
+
+server:
+  port: 8080
